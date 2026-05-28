@@ -61,3 +61,5 @@ require (
 	golang.org/x/time v0.15.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
+
+replace github.com/prometheus/exporter-toolkit => github.com/randomizedcoder/exporter-toolkit v0.0.0-20260528023150-9919cadd20bc
